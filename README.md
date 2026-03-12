@@ -6,11 +6,13 @@ The system analyzes transaction features such as **transaction amount, category,
 
 ---
 
-# 🚀 Live Demo
+## 🚀 Live Demo
 
-The deployed application can be accessed here:
-
-https://fraud-detection-system-ztmdkfblflcrgthj4es34t.streamlit.app/
+<p align="center">
+  <a href="https://fraud-transaction-detection-system.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Open%20Live%20App-Streamlit-red?style=for-the-badge&logo=streamlit">
+  </a>
+</p>
 
 ---
 
@@ -164,7 +166,7 @@ fraud-detection-project
 ### Clone Repository
 
 ```
-git clone https://github.com/sagarjain2205/fraud-detection-system.git
+ git clone https://github.com/sagarjain2205/Fraud-transaction-detection-system.git
 ```
 
 ### Install Dependencies
